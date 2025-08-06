@@ -6,7 +6,7 @@ interface VideoPlayerProps {
   video: {
     _id: string;
     videotitle: string;
-    filepath: string; // example: "uploads/video/vdo.mp4"
+    filepath: string;
   };
 }
 
@@ -21,7 +21,7 @@ export default function VideoPlayer({ video }: VideoPlayerProps) {
         ref={videoRef}
         className="w-full h-full"
         controls
-        poster="/placeholder.svg?height=480&width=854"
+        poster={`/placeholder.svg?height=480&width=854`}
       >
         <source src={videoUrl} type="video/mp4" />
         Your browser does not support the video tag.
